@@ -434,7 +434,6 @@
 (define-public (generate-nullifier-hash (secret (buff 32)) (commitment (buff 32)))
     (ok (sha256 (concat secret commitment)))
 )
-
 ;; Verify commitment matches secret
 (define-public (verify-commitment-secret (secret (buff 32)) (commitment (buff 32)))
     (ok (is-eq commitment (sha256 secret)))
