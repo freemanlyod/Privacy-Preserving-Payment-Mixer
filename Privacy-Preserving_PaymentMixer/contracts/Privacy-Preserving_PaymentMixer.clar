@@ -286,7 +286,6 @@
         (ok commitment)
     )
 )
-
 ;; Schedule a withdrawal (two-step process for privacy)
 (define-public (schedule-withdrawal
     (nullifier (buff 32))
