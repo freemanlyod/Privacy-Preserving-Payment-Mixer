@@ -371,7 +371,6 @@
         (ok true)
     )
 )
-
 ;; Direct withdrawal with nullifier (for advanced users)
 (define-public (withdraw-direct
     (nullifier (buff 32))
