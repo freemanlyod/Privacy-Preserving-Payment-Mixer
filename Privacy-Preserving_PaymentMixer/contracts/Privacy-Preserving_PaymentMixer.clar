@@ -341,7 +341,6 @@
         (ok withdrawal-id)
     )
 )
-
 ;; Execute a scheduled withdrawal after delay
 (define-public (execute-withdrawal (withdrawal-id uint))
     (let
