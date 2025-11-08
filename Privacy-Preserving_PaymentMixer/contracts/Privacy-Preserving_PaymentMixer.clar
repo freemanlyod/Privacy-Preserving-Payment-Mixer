@@ -519,7 +519,6 @@
         (map-set pool-balances { pool-id: u4 } { balance: u0, deposit-count: u0 })
     )
 )
-
 ;; Initialize contract
 (begin
     (initialize-pools)
