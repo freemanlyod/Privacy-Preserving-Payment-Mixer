@@ -227,7 +227,6 @@
 )
 
 ;; Public functions
-
 ;; Deposit funds into the mixer with a commitment
 (define-public (deposit
     (commitment (buff 32))
